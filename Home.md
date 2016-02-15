@@ -6,10 +6,10 @@
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60"  hspace= 15></a>
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 ### 穿越電視劇【雷人水滸】(全集|百度盤)
-<a href="http://pan.baidu.com/s/1eRvlOGi" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13035210/5787fb84-d318-11e5-9ca7-53fc251cd15d.jpg" width="630"></a>
+<a href="http://pan.baidu.com/s/1eRvlOGi" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13035210/5787fb84-d318-11e5-9ca7-53fc251cd15d.jpg" width="635"></a>
 
 ### 【雷人水滸】續【李逵外傳】(全集|百度盤)
-<a href="http://pan.baidu.com/s/1mhtUfwO" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13035223/8d08cd9c-d318-11e5-90b1-d59f903d271b.jpg" width="630"></a>
+<a href="http://pan.baidu.com/s/1mhtUfwO" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13035223/8d08cd9c-d318-11e5-90b1-d59f903d271b.jpg" width="635"></a>
 
 #### 劇集介紹
 系列穿越劇《雷人水滸》以中國古典四大名著之一的《水滸傳》為背景，原著中描寫了水泊梁山一百單八將被逼上樑山，起義造反的故事。他們講究忠義，劫富濟貧，打抱不平，不滿貪官污吏，與腐化的朝廷抗爭。  而該劇借古諷今，借梁山好漢穿越到現代的遭遇，利用舞台劇和電視劇相結合的手法演繹當今中國大陸的一系列社會真實事件，例如食品安全、道德敗壞、貪污腐敗等等，並借梁山好漢之口發出了“紅朝還不如宋朝”的感慨。  主人公們穿越的時空總共有三部分，包括現在的加拿大、現在的紅朝和九百年前的宋朝。全劇以實景拍攝，綠屏摳像和視覺效果（VFX）完成，使畫面形成一種較強的對比，而且同時展現出不同時空的氛圍和感受。表現手法上，通過前期的準備和後期的技術，使現實的事件超現實地呈現出來，令時效性和時事性更好地增強。
