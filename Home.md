@@ -7,6 +7,8 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 ## **諷刺喜劇《大褲衩》**（第一季全 | 第二季火热更新中）
 <a href="http://pan.baidu.com/s/1sk3vh9N" target="_blank"><img src="https://cloud.githubusercontent.com/assets/17208008/13448352/8071e6ba-dff0-11e5-8f33-18d7561d2f87.jpg" width="637"></a>
+### 简介
+《大褲衩》第二季（共10集）延續前一季的諷刺喜劇風格，在幽默搞笑的同時，又不失深刻思索。每集故事都取材於一年以來在中國大陸發生的真實事件，尤其是涉及央視內部的有較大影響的事件（如畢福劍事件），在劇中都有巧妙展現。集娛樂性與時事性於一身，是《大褲衩》系列劇的特點，因此有網友將其比喻為是美劇《生活大爆炸》和《紙牌屋》的合體。
 
 ## **穿越電視劇《雷人水滸》**（十集全 | 百度盤）
 <a href="http://pan.baidu.com/s/1eRvlOGi" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13035210/5787fb84-d318-11e5-9ca7-53fc251cd15d.jpg" width="637"></a>
