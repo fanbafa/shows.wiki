@@ -11,7 +11,7 @@
 《大褲衩》第二季（共10集）延續前一季的諷刺喜劇風格，在幽默搞笑的同時，又不失深刻思索。每集故事都取材於一年以來在中國大陸發生的真實事件，尤其是涉及央視內部的有較大影響的事件（如畢福劍事件），在劇中都有巧妙展現。集娛樂性與時事性於一身，是《大褲衩》系列劇的特點，因此有網友將其比喻為是美劇《生活大爆炸》和《紙牌屋》的合體。
 
 ## **穿越電視劇《雷人水滸》**（十集全 | 百度盤）
-<a href="http://pan.baidu.com/s/1eRvlOGi" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13035210/5787fb84-d318-11e5-9ca7-53fc251cd15d.jpg" width="637"></a>
+<a href="http://pan.baidu.com/s/1RY426" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13035210/5787fb84-d318-11e5-9ca7-53fc251cd15d.jpg" width="637"></a>
 
 ##**《雷人水滸》之李逵外傳**（十三集全 | 百度盤）
 <a href="http://pan.baidu.com/s/1mhtUfwO" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13035223/8d08cd9c-d318-11e5-90b1-d59f903d271b.jpg" width="637"></a>
